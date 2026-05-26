@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ChatBot Pro</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="logo">🤖 ChatBot Pro</a>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="../chats/chats.html" class="nav-item">
+                    <span class="nav-icon">💬</span>
+                    <span>Chats</span>
+                </a>
+                <a href="../integrations/integrations.html" class="nav-item">
+                    <span class="nav-icon">🔗</span>
+                    <span>Integrations</span>
+                </a>
+                <a href="../analytics/analytics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span>Analytics</span>
+                </a>
+                <a href="../settings/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+                <a href="../contact/contact.html" class="nav-item">
+                    <span class="nav-icon">📞</span>
+                    <span>Contact</span>
+                </a>
+                <a href="../about/about.html" class="nav-item">
+                    <span class="nav-icon">ℹ️</span>
+                    <span>About</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="nav-item logout-btn">
+                    <span class="nav-icon">🚪</span>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h1>Dashboard</h1>
+                <div class="user-info">
+                    <span id="user-email">user@example.com</span>
+                    <div class="avatar">👤</div>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">💬</div>
+                        <div class="stat-content">
+                            <h3>Total Chats</h3>
+                            <p class="stat-value" id="total-chats">0</p>
+                            <span class="stat-change positive">+12% from last week</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🔗</div>
+                        <div class="stat-content">
+                            <h3>Active Integrations</h3>
+                            <p class="stat-value" id="active-integrations">0</p>
+                            <span class="stat-change positive">+2 new this month</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📋</div>
+                        <div class="stat-content">
+                            <h3>Templates Used</h3>
+                            <p class="stat-value" id="templates-used">0</p>
+                            <span class="stat-change">Out of 80+ available</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-content">
+                            <h3>System Status</h3>
+                            <p class="stat-value status-online">Online</p>
+                            <span class="stat-change positive">All systems operational</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h2>Quick Actions</h2>
+                    <div class="actions-grid">
+                        <a href="../chats/chats.html" class="action-card">
+                            <span class="action-icon">💬</span>
+                            <h3>Start New Chat</h3>
+                            <p>Test your chatbot with sample conversations</p>
+                        </a>
+                        <a href="../integrations/integrations.html" class="action-card">
+                            <span class="action-icon">🔗</span>
+                            <h3>Add Integration</h3>
+                            <p>Connect your website or business data</p>
+                        </a>
+                        <a href="../analytics/analytics.html" class="action-card">
+                            <span class="action-icon">📈</span>
+                            <h3>View Analytics</h3>
+                            <p>Check your chatbot performance metrics</p>
+                        </a>
+                        <a href="../settings/settings.html" class="action-card">
+                            <span class="action-icon">⚙️</span>
+                            <h3>Configure Bot</h3>
+                            <p>Customize your chatbot settings</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-list" id="activity-list">
+                        <div class="activity-item">
+                            <span class="activity-icon">🎉</span>
+                            <div class="activity-content">
+                                <p>Welcome to ChatBot Pro! Start by adding your first integration.</p>
+                                <span class="activity-time">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

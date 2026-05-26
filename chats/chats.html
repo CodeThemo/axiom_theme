@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chats - ChatBot Pro</title>
+    <link rel="stylesheet" href="chats.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="logo">🤖 ChatBot Pro</a>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="../dashboard/dashboard.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="chats.html" class="nav-item active">
+                    <span class="nav-icon">💬</span>
+                    <span>Chats</span>
+                </a>
+                <a href="../integrations/integrations.html" class="nav-item">
+                    <span class="nav-icon">🔗</span>
+                    <span>Integrations</span>
+                </a>
+                <a href="../analytics/analytics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span>Analytics</span>
+                </a>
+                <a href="../settings/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+                <a href="../contact/contact.html" class="nav-item">
+                    <span class="nav-icon">📞</span>
+                    <span>Contact</span>
+                </a>
+                <a href="../about/about.html" class="nav-item">
+                    <span class="nav-icon">ℹ️</span>
+                    <span>About</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="nav-item logout-btn">
+                    <span class="nav-icon">🚪</span>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chats-layout">
+                <!-- Chat History Panel -->
+                <div class="chat-history-panel">
+                    <div class="panel-header">
+                        <h2>Chat History</h2>
+                        <button id="clear-chats" class="btn-icon" title="Clear all chats">🗑️</button>
+                    </div>
+                    <div class="chat-list" id="chat-list">
+                        <!-- Chat items will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Chat Window -->
+                <div class="chat-window">
+                    <div class="chat-header">
+                        <div class="bot-info">
+                            <span class="bot-avatar">🤖</span>
+                            <div>
+                                <h3 id="bot-name">AI Assistant</h3>
+                                <span class="status-indicator">● Online</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message bot">
+                            <div class="message-content">
+                                <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                                <span class="message-time">Now</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <form id="chat-form" class="chat-form">
+                            <input 
+                                type="text" 
+                                id="user-input" 
+                                placeholder="Type your message..." 
+                                autocomplete="off"
+                                required
+                            >
+                            <button type="submit" class="send-btn">
+                                <span>➤</span>
+                            </button>
+                        </form>
+                        <p class="input-hint">Press Enter to send • Powered by 80+ templates</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="chats.js"></script>
+</body>
+</html>

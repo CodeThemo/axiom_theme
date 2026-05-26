@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrations - ChatBot Pro</title>
+    <link rel="stylesheet" href="integrations.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="../index.html" class="logo">🤖 ChatBot Pro</a>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="../dashboard/dashboard.html" class="nav-item"><span class="nav-icon">📊</span><span>Dashboard</span></a>
+                <a href="../chats/chats.html" class="nav-item"><span class="nav-icon">💬</span><span>Chats</span></a>
+                <a href="integrations.html" class="nav-item active"><span class="nav-icon">🔗</span><span>Integrations</span></a>
+                <a href="../analytics/analytics.html" class="nav-item"><span class="nav-icon">📈</span><span>Analytics</span></a>
+                <a href="../settings/settings.html" class="nav-item"><span class="nav-icon">⚙️</span><span>Settings</span></a>
+                <a href="../contact/contact.html" class="nav-item"><span class="nav-icon">📞</span><span>Contact</span></a>
+                <a href="../about/about.html" class="nav-item"><span class="nav-icon">ℹ️</span><span>About</span></a>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="nav-item logout-btn"><span class="nav-icon">🚪</span><span>Logout</span></button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h1>Integrations</h1>
+            </header>
+
+            <div class="integrations-content">
+                <div class="integration-form-card">
+                    <h2>Add New Integration</h2>
+                    <p class="form-description">Connect your business data to power your chatbot with accurate information.</p>
+                    
+                    <form id="integration-form">
+                        <div class="form-group">
+                            <label for="brand-name">Brand/Company Name *</label>
+                            <input type="text" id="brand-name" placeholder="e.g., Acme Corporation" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="website-url">Website URL</label>
+                            <input type="url" id="website-url" placeholder="https://www.example.com">
+                            <span class="field-hint">We'll simulate extracting data from this URL</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="business-info">Business Information</label>
+                            <textarea id="business-info" rows="5" placeholder="Paste your business description, FAQ, policies, or any relevant information here..."></textarea>
+                            <span class="field-hint">Include details like delivery times, return policies, support hours, etc.</span>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" id="generate-json-btn" class="btn-secondary">Generate JSON Preview</button>
+                            <button type="submit" class="btn-primary">Save Integration</button>
+                        </div>
+                    </form>
+
+                    <div id="json-preview" class="json-preview hidden">
+                        <h3>Generated JSON Preview</h3>
+                        <pre id="json-output"></pre>
+                    </div>
+                </div>
+
+                <div class="saved-integrations">
+                    <h2>Saved Integrations</h2>
+                    <div id="integrations-list" class="integrations-list">
+                        <p class="empty-state">No integrations saved yet. Add your first integration above.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="integrations.js"></script>
+</body>
+</html>

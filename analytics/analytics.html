@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - ChatBot Pro</title>
+    <link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header"><a href="../index.html" class="logo">🤖 ChatBot Pro</a></div>
+            <nav class="sidebar-nav">
+                <a href="../dashboard/dashboard.html" class="nav-item"><span class="nav-icon">📊</span><span>Dashboard</span></a>
+                <a href="../chats/chats.html" class="nav-item"><span class="nav-icon">💬</span><span>Chats</span></a>
+                <a href="../integrations/integrations.html" class="nav-item"><span class="nav-icon">🔗</span><span>Integrations</span></a>
+                <a href="analytics.html" class="nav-item active"><span class="nav-icon">📈</span><span>Analytics</span></a>
+                <a href="../settings/settings.html" class="nav-item"><span class="nav-icon">⚙️</span><span>Settings</span></a>
+                <a href="../contact/contact.html" class="nav-item"><span class="nav-icon">📞</span><span>Contact</span></a>
+                <a href="../about/about.html" class="nav-item"><span class="nav-icon">ℹ️</span><span>About</span></a>
+            </nav>
+            <div class="sidebar-footer"><button id="logout-btn" class="nav-item logout-btn"><span class="nav-icon">🚪</span><span>Logout</span></button></div>
+        </aside>
+        <main class="main-content">
+            <header class="top-bar"><h1>Analytics</h1></header>
+            <div class="analytics-content">
+                <div class="stats-overview">
+                    <div class="stat-card"><div class="stat-value" id="total-messages">0</div><div class="stat-label">Total Messages</div></div>
+                    <div class="stat-card"><div class="stat-value" id="active-users">0</div><div class="stat-label">Active Users (Simulated)</div></div>
+                    <div class="stat-card"><div class="stat-value" id="templates-used">0</div><div class="stat-label">Templates Used</div></div>
+                    <div class="stat-card"><div class="stat-value" id="satisfaction-rate">0%</div><div class="stat-label">Satisfaction Rate</div></div>
+                </div>
+                <div class="chart-section">
+                    <h2>Chat Volume (Last 7 Days)</h2>
+                    <div class="bar-chart" id="chat-volume-chart"></div>
+                </div>
+                <div class="templates-section">
+                    <h2>Most Used Templates</h2>
+                    <div class="templates-list" id="templates-list"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="analytics.js"></script>
+</body>
+</html>
